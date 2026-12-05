@@ -27485,6 +27485,1862 @@
     "gallery/explorer/f24b770f1b8c071fc040c3d16d8e23448f7ef8b91313b7b1ca0081672a81441f/m58-m59-m60-m84-m86-m87-m88-m89-m90-m91-m98-m99-m100-markarians-chain-8--a75f358990.dzi": {
       "sha256": "03bc8b9fd1382f7a48dc82b86fefcb3d9bd04d9c924df082c7b8bb9a932fc056",
       "bytes": 206
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/0/0_0.jpeg": {
+      "sha256": "e458e7ea12754d84b5ac0624c05f97d2863fb3d945ae80765f4921ea5911323a",
+      "bytes": 267
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/1/0_0.jpeg": {
+      "sha256": "378e1dae601274a6298f756c4222ec69c3ca6266ea2783ae5e70f79d2340d7f9",
+      "bytes": 275
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/10/0_0.jpeg": {
+      "sha256": "2f78c800d79210b2bc02c7b2cf38644e6d675acdf3942b14b6ebfb5854931186",
+      "bytes": 88617
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/10/1_0.jpeg": {
+      "sha256": "e272431637b5e5ae28164c39d301b5499a8964b2899c0a7a03d62660284621a1",
+      "bytes": 43781
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/11/0_0.jpeg": {
+      "sha256": "82c50b9c87eb0ed2bdb10921b3651ff8b4dda6a9827f06f2ed3f4e426d3ec6f3",
+      "bytes": 116184
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/11/0_1.jpeg": {
+      "sha256": "124aeea907398e1ca2720702d5273cb7a4472eb434d5b0d64345ba307f52a9ac",
+      "bytes": 65323
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/11/1_0.jpeg": {
+      "sha256": "8c8756af6efd3a68947f56e21c3bda4b62a79c0c3636f6aaf0030248404bd785",
+      "bytes": 110688
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/11/1_1.jpeg": {
+      "sha256": "3c7c48c0498b35a5d60dadcea26cfe5c9dd6e705feb473fa7c8bcd83238da9ae",
+      "bytes": 57914
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/11/2_0.jpeg": {
+      "sha256": "894e9522facd29501bcf6e9d6ab5935f3e783176dfc9a168d968037bd4256c2c",
+      "bytes": 107013
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/11/2_1.jpeg": {
+      "sha256": "0b3aec3b4f38c7d43aa7c196dcc2e2a8d6c9a663cb57829969ec506fea7ae90d",
+      "bytes": 65336
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/0_0.jpeg": {
+      "sha256": "3243d5577709bc2d18fe9ed03e58e63102f51f489e57e9ed2f4249a9aea2e251",
+      "bytes": 135556
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/0_1.jpeg": {
+      "sha256": "a70a81c8e3be06f8cb09af44667b02cd19ed9d9633d27e3b4f7451508733a5da",
+      "bytes": 102651
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/0_2.jpeg": {
+      "sha256": "5598b55bd10cbcbab5ba0fcfbccce033e6f0459ffeb3ce734083249375858652",
+      "bytes": 88437
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/0_3.jpeg": {
+      "sha256": "23b5ada5f18611ad3c21e76ede56271ed72f1658ddd36dd791d0abce54cc831c",
+      "bytes": 28054
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/1_0.jpeg": {
+      "sha256": "60a6dd50a4c39369fb2fc360eca878337ea915de366419a95efa12e1da4642ff",
+      "bytes": 113415
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/1_1.jpeg": {
+      "sha256": "aad8bb2189473ac938ceb9e6a06d4e76cacfdf48f0438b45f4e500bfdeafd972",
+      "bytes": 90075
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/1_2.jpeg": {
+      "sha256": "285cd8ebd1a5d3c6ce64f634f621cced3ba46be2a3d7aa70d7151ab5fba8b768",
+      "bytes": 71962
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/1_3.jpeg": {
+      "sha256": "ca4ce02e6b167e8fde41054d018a23752515455d7ff10015a9f31407e05b5908",
+      "bytes": 34992
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/2_0.jpeg": {
+      "sha256": "41d007bd9eb3685323c1d1d0bf6b9d593ca23be0888c87393e5915d12dd975d0",
+      "bytes": 112459
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/2_1.jpeg": {
+      "sha256": "c678449023c5f9503dfa575775788e379d7f3c2eb9cd4617b1c94d8a80662a24",
+      "bytes": 90213
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/2_2.jpeg": {
+      "sha256": "6021bef2a389e30d4ef881030611ef5da0aba2f7bc4126285faf02ae9a36eb33",
+      "bytes": 64668
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/2_3.jpeg": {
+      "sha256": "b85529f033cc0f40514a964708daf11e446966c7fd30e70862b5d9c72360a4c7",
+      "bytes": 30466
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/3_0.jpeg": {
+      "sha256": "03d45e4086f995b2b2838abe4fb45ad6803001698bd5f2a3bc2c25307c499392",
+      "bytes": 87315
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/3_1.jpeg": {
+      "sha256": "e4a764d6c9d1a437d962d498b2f7cb835302fb9752990450bd3f84e485daee28",
+      "bytes": 93704
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/3_2.jpeg": {
+      "sha256": "4132d92a546c379da42a54bdd80476dfbfe78a14b2b7c7fbf234e00f35cc0f3b",
+      "bytes": 77763
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/3_3.jpeg": {
+      "sha256": "027bb16a28d993b147f2350eea1614e79c63fb3c1c3221a182a75445213df323",
+      "bytes": 30246
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/4_0.jpeg": {
+      "sha256": "1ffee6a85b1f585166a23bbcd93f6d69ccc0e777231348ee7dfd80f027646a2f",
+      "bytes": 72660
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/4_1.jpeg": {
+      "sha256": "6cbddc679f9c62abf3e56872aae0d97f4aca3ba92e1ff21e61b187d04d5ca84a",
+      "bytes": 98534
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/4_2.jpeg": {
+      "sha256": "90a955b0acc1b194b9ba3c9b7401c513a972db025b7345600a224586ad8bc7ed",
+      "bytes": 78320
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/4_3.jpeg": {
+      "sha256": "163e50680b479b8c303a980fd3ddb34b5560390d85ecc841f7ce3aacb0f9f985",
+      "bytes": 44329
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/5_0.jpeg": {
+      "sha256": "9dbd143a1365d3ff7bc2120265ee7c2f48fce30df724e5ccd67eb34a20c2305a",
+      "bytes": 103846
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/5_1.jpeg": {
+      "sha256": "11734c4f4e374adb40348f8489c3144da2542a02ea9ce9cea9efa6d5b86e5867",
+      "bytes": 106264
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/5_2.jpeg": {
+      "sha256": "fe50822a1f29caca4d170c64af498da457084515f3b7c6bc4fc55e4488b03a20",
+      "bytes": 100435
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/12/5_3.jpeg": {
+      "sha256": "674d6fa42109ae44a53cbdbf31d334b5c87e23157cb5d28b727db49971742db7",
+      "bytes": 34161
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_0.jpeg": {
+      "sha256": "73a1b588830897b9a133dc6c1f03ae5313e05546a6889d123860c554230a2cce",
+      "bytes": 148498
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_1.jpeg": {
+      "sha256": "345892af6f635993857abfa99bbbdfda2c70bb4cb4d98123e68c863adaa661db",
+      "bytes": 92286
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_2.jpeg": {
+      "sha256": "80d778f59dc65408d08ec5437d3f43073aa7c8bb45cb1e4eea063d470497ffe2",
+      "bytes": 70936
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_3.jpeg": {
+      "sha256": "94193ae638ad66e3d92a9c2ae47008da0e29ae6fe2c3dace113fdb203c0f1cb6",
+      "bytes": 78346
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_4.jpeg": {
+      "sha256": "712fdbf916da2dee71d23b7eacb477e1c880871be05a989ba49ad7250bdf1a9b",
+      "bytes": 98830
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_5.jpeg": {
+      "sha256": "bd4869ff91de85f4fb1244638832567ec56216ff34cc6ce8bfb8f68e4f8d6fac",
+      "bytes": 53760
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/0_6.jpeg": {
+      "sha256": "971d29a49f73fc683da07b4c3b7a8b2a77849bc598383a86528a8a73d3f0c252",
+      "bytes": 38491
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_0.jpeg": {
+      "sha256": "b22fb4909be73647532bb8e4a228ea2e637e450456924f8bda85be89c3365cbe",
+      "bytes": 147550
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_1.jpeg": {
+      "sha256": "36e68142bbdc25632aabcf9d909b81c6d9c2f5d5965ac729826f2b5ec4e008e4",
+      "bytes": 101725
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_2.jpeg": {
+      "sha256": "afa28ad896312f0ab848098a60db66862a6b9e59a7381412d157d280025e9a39",
+      "bytes": 88107
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_3.jpeg": {
+      "sha256": "5635d01bf588693a9101352b7ab18441317f2838aec946fa9ee260deaf5eea4f",
+      "bytes": 75640
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_4.jpeg": {
+      "sha256": "bc3f445ad9947d15685256b29f14a504c84c4ae2dda71d8842356f776edef8f3",
+      "bytes": 65766
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_5.jpeg": {
+      "sha256": "d91ad4f6816a89d66ebae2442cf94851a86edc5eb46c04a26694d9bdd3c04401",
+      "bytes": 60512
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/1_6.jpeg": {
+      "sha256": "cc3419972dc0d148083af49580cd419fe6a40262570ad0df4cc477a8cfd8eeb5",
+      "bytes": 41228
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_0.jpeg": {
+      "sha256": "f09a59834320babde73cdaf9b2ba28d3d931adb574cf5c851940f64e80917913",
+      "bytes": 101759
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_1.jpeg": {
+      "sha256": "afcf03646ed99c38febe55d82d7c849a7819f8861ca83d8007d1ee309523e536",
+      "bytes": 54385
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_2.jpeg": {
+      "sha256": "303ce050d1b87a0050bfc7125f8e1a20cdabcd4098113e813386fe2466e896b1",
+      "bytes": 78137
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_3.jpeg": {
+      "sha256": "5117b90d7c6003e99ad952ae30375aa1a0b5f42c6b70a6bc607b6238109de18a",
+      "bytes": 70796
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_4.jpeg": {
+      "sha256": "ee5a7d41df47cda94c67687d75587e1d84c198b03963e363794c0f382d9e9fec",
+      "bytes": 98765
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_5.jpeg": {
+      "sha256": "3099ad51b6fb4f2ad343674160cdabd855ed974c1513c0a1c36dc5172b334e75",
+      "bytes": 115959
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/10_6.jpeg": {
+      "sha256": "0b1202bb1654626e19e01557185ed1c8a0601f0d808b7e5232f02ce74d355187",
+      "bytes": 59951
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_0.jpeg": {
+      "sha256": "20f5043ad6e7833e6f4ec4b15b478cb94c7c1ed06b5006930a7839c34d5cf598",
+      "bytes": 111601
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_1.jpeg": {
+      "sha256": "eb6ca5360933ada60a58b47d4094949aa25fd622f5fa55ac875b9636bfea71dc",
+      "bytes": 119223
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_2.jpeg": {
+      "sha256": "e83c055215932f3b45feb00d445f005e75e06dfa1641b58fd1b9a3134e53bfbf",
+      "bytes": 97631
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_3.jpeg": {
+      "sha256": "2e3c4fa25a9b319f24493c44f22ed279a8efdc6d50a12999bacc73e59850a42c",
+      "bytes": 117105
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_4.jpeg": {
+      "sha256": "cca55817b9ec2670ed691539a094640d1584391d85d6d706e9cdf7ef0cdba43a",
+      "bytes": 92562
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_5.jpeg": {
+      "sha256": "ff9bd3a16560284589297664b0d061e8db0426af13fb8b464b2a2b9b29f47dec",
+      "bytes": 75066
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/11_6.jpeg": {
+      "sha256": "1978a2393505ce3943820fe138b345db6fabfc57c5e230b719f5d5ce9a59dfb2",
+      "bytes": 50795
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_0.jpeg": {
+      "sha256": "263a53499482d94e5b681eb8eea2d8e9b8e1ae870596d232ea3cd3ebd13a342b",
+      "bytes": 112835
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_1.jpeg": {
+      "sha256": "f2b64e63f216a9eae3582e85167b7da51e5170f28a5348fa389f4692cc274f8a",
+      "bytes": 100659
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_2.jpeg": {
+      "sha256": "9ef3d43ffb02171f29c2fc58443f810ce5e40a1057cb7b81cce461f08c6781ba",
+      "bytes": 82341
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_3.jpeg": {
+      "sha256": "978964fed0685052efbefd13454e94104d700f0c32908e5c8dfeda24feac31e0",
+      "bytes": 61871
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_4.jpeg": {
+      "sha256": "efa114aaa1bff2c3fee257dddec6901f15c884ea7ccb2866619f5ee1e612ffde",
+      "bytes": 47782
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_5.jpeg": {
+      "sha256": "4680e514fdebb1f6158bd9c72e69ac5f7bd0c874161f0ff069fb504640171a84",
+      "bytes": 63742
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/2_6.jpeg": {
+      "sha256": "27ea8ac63b9999604882e522fc58cee71623a5d34949b1d40764165a5866aef3",
+      "bytes": 50349
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_0.jpeg": {
+      "sha256": "54ff851c140dbea8b86787f347ec30ef003da56e4744df93f816c42d1d02e654",
+      "bytes": 95269
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_1.jpeg": {
+      "sha256": "456c1372d17f5c14f21c190346efeb77cc97b4cd0dd4f89157218138d9f85a03",
+      "bytes": 91178
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_2.jpeg": {
+      "sha256": "eb06326061b6f776711a70b9b0896879de0ff164b185fe1061660880a2a169ba",
+      "bytes": 80449
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_3.jpeg": {
+      "sha256": "70dbca818ce46990912e53aa95cc02df69de415d14e077100a447f628b9b9aee",
+      "bytes": 56072
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_4.jpeg": {
+      "sha256": "f75fdbe931d716a6d8958d1d8e78924e2e76cd48f4a5083bbe6c66c3e829c652",
+      "bytes": 44320
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_5.jpeg": {
+      "sha256": "6fb0a31e3a7db6f018a8c8c23989f80a6ec2ea98c8b6d425e8e25254471bfad2",
+      "bytes": 53135
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/3_6.jpeg": {
+      "sha256": "d185068a364d89fad6ddf6abd277760c5f8f408b2dfcb127806374541ac77cd4",
+      "bytes": 48656
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_0.jpeg": {
+      "sha256": "7030d2c2e705f6264057a5b3ef02eb6d18f93e30fa65c378ef00f1e71d28624d",
+      "bytes": 94578
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_1.jpeg": {
+      "sha256": "d92ec9c58b89106f012e399fdf13d08faa8d5b5ab762f1c498c5fdaf3adc7131",
+      "bytes": 87152
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_2.jpeg": {
+      "sha256": "ade976d94bf879f0dc83d7ba60adc843dbfa7e39064fc43aaa778cbb90a16018",
+      "bytes": 75454
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_3.jpeg": {
+      "sha256": "ccb381b1591d0f26a9c48b846e2769f9c63bea0157654b23ce9c437ba51b559a",
+      "bytes": 46760
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_4.jpeg": {
+      "sha256": "89302914594a19573d4306bc369411ce1c3d59ccb8d0e31eb6d5261b4915a112",
+      "bytes": 38575
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_5.jpeg": {
+      "sha256": "ff0dd1287f1148d01a8c8bc5682084513db615486147ff213f145c0585394e1a",
+      "bytes": 61741
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/4_6.jpeg": {
+      "sha256": "037597671ea6112d5269cfb4c2ae3b16323b2f1cdb4fe3ae0641ca9664c54187",
+      "bytes": 51548
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_0.jpeg": {
+      "sha256": "b36ab0c9d2e67cc40b2b35b3b45d830f7a7036abb15e6ac4334557493ca8ac22",
+      "bytes": 87114
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_1.jpeg": {
+      "sha256": "300193d7dbe1038bd79fcacf74b7a1b704011eb9256429936b98c13498551ea4",
+      "bytes": 89402
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_2.jpeg": {
+      "sha256": "a01905c04d9157bd77e71debe9cfcaeb7b39d01d9d7e99a485601d30da38a867",
+      "bytes": 75182
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_3.jpeg": {
+      "sha256": "942c2b11902824a6350efbb3bb33cfbed91235dde4327fd7fa2c8b575e132520",
+      "bytes": 66306
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_4.jpeg": {
+      "sha256": "8b9e0b7f9a943ab23caa589a2f7bbda90b77aa174620253ee7308906cfb54d81",
+      "bytes": 44097
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_5.jpeg": {
+      "sha256": "9e99f8d7473a941e81be65ae6dc2a4a3311726a892fe3e6fec200be5754e16ed",
+      "bytes": 56370
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/5_6.jpeg": {
+      "sha256": "e804d2a64a4bd6d95062ae853eac37252dc609c939b3a8db0e909ce35e926d2a",
+      "bytes": 40453
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_0.jpeg": {
+      "sha256": "b2e98bdc368a1bb633ff0693c14b4ee77a57d4e4cfa580330d25a81a66c71235",
+      "bytes": 69676
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_1.jpeg": {
+      "sha256": "f921aac34a629c0d72a9c3e5c687f01ce21f277d04ff8dc2286252ae34aa4ab5",
+      "bytes": 74690
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_2.jpeg": {
+      "sha256": "6673d78b879f1539f73b97af8807563c5eafad25b509fa7c17e6c49cf2f993f5",
+      "bytes": 78799
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_3.jpeg": {
+      "sha256": "061f33d3e067b66b8aa22d4018e6550a3d04de60794d522f400e93653c6c0e5a",
+      "bytes": 68202
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_4.jpeg": {
+      "sha256": "4fe9c22af91330b8c2166c09e2b1493482f05f1c33a1d3351b6214c9b34a3d71",
+      "bytes": 50145
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_5.jpeg": {
+      "sha256": "5c4b901d9c7c5d7bc5b71e5522546d97884a0da4e4ccd17bfed4aa4db7e123db",
+      "bytes": 66542
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/6_6.jpeg": {
+      "sha256": "b19712436632b88267015f8fdf2c8671667c839c8cae11ccddb8cf7d1e4792b2",
+      "bytes": 40750
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_0.jpeg": {
+      "sha256": "081322d92dfedd2fecd8e1034e745217d367b255a5007d6c7dbe7362a6372560",
+      "bytes": 52729
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_1.jpeg": {
+      "sha256": "04f38afc75111471199088d203468809ecaa801d76cffdb25d23ea0d8b7a4851",
+      "bytes": 64734
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_2.jpeg": {
+      "sha256": "8770c8027814a6d2e6d4f889e62d9a779e4de8efe77bfd44c9c708d82054155d",
+      "bytes": 63854
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_3.jpeg": {
+      "sha256": "602fb3b9ef7f5e4cce2a07d14439f498b3ade76ece34b81178f769c395cd38a3",
+      "bytes": 64629
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_4.jpeg": {
+      "sha256": "ab440deb0b39bbe84f3731b55659a1e576cce4817d7530fc77bfca13f7190395",
+      "bytes": 52603
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_5.jpeg": {
+      "sha256": "3276800ff2d6728806e3603f9360fe722366f815559454c06cc641252d117344",
+      "bytes": 80068
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/7_6.jpeg": {
+      "sha256": "bd219b8fa8f9c8c658dafa95b5cd46fff1edb074a2549dcfef21702cc76ad720",
+      "bytes": 48692
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_0.jpeg": {
+      "sha256": "dcc8d0f41900c6f606503cda9db899ed4bd2a4a99e34811d510598e01e9e9263",
+      "bytes": 44325
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_1.jpeg": {
+      "sha256": "ae9a1c834102f8f4f1148a25633c8e7b93be1c8ef47262c23af7ceeb5a03f1c4",
+      "bytes": 55646
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_2.jpeg": {
+      "sha256": "e65fe1a68c5489fd96bbbbd273c5f47c9852255b35274846f82451441a97d74c",
+      "bytes": 62869
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_3.jpeg": {
+      "sha256": "8813d38948b8312636023666263aa3b2ce5e04e01c9f5ea9a37a82de67952efa",
+      "bytes": 56524
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_4.jpeg": {
+      "sha256": "e51e5a7afebc0c2b106edaa204d97f8e1c31a9510cd97e4a31722e84501c6013",
+      "bytes": 53362
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_5.jpeg": {
+      "sha256": "3f2643a848f6ce8d14a55fcbdb31ae42b9803d5c130dfddc4cb9d7cef8d26fca",
+      "bytes": 53409
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/8_6.jpeg": {
+      "sha256": "2304734e401ac9f50fd37281207db7cee600190b802cd2d2fea85801f242082a",
+      "bytes": 79640
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_0.jpeg": {
+      "sha256": "0370daab18ef99f78a9343d192117e425741e7d942355308f8093da6abddf0b0",
+      "bytes": 68690
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_1.jpeg": {
+      "sha256": "3d3b2bdc41facfe235f48328a917b4be338933c7a474c2bc5ef835eeabb9af72",
+      "bytes": 49464
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_2.jpeg": {
+      "sha256": "7c52429cba326628dcaa7526f79d326c69002000cd48fc3533d1a398d1f39d0f",
+      "bytes": 95398
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_3.jpeg": {
+      "sha256": "972b5fd1c00f7b33f762203f1fcbf3e45918dec40f01af8bdfb701d9cfeec390",
+      "bytes": 84264
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_4.jpeg": {
+      "sha256": "10cf809cb5d436acdc7b97876675fb63d1d71700a579e8bd36b77cd021f16f91",
+      "bytes": 53257
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_5.jpeg": {
+      "sha256": "f0bd2b990ce1b98ba6fd5ada94deb12995677b8c992121cad6ac0068a232afcd",
+      "bytes": 91064
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/13/9_6.jpeg": {
+      "sha256": "c3dc388a7f5c438075305a804fd466d1aab8bf31a90708b022c7b316d71a1c3f",
+      "bytes": 96032
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_0.jpeg": {
+      "sha256": "df8c2cfb5ec6e45b45f9c138ad5fc4be61b6afef66b09ec80b3ab5238bd59ba4",
+      "bytes": 115195
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_1.jpeg": {
+      "sha256": "aefa63a2cf0133137f709d9953962e560c284709062a9adbc4ad804c71505584",
+      "bytes": 101062
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_10.jpeg": {
+      "sha256": "d6964f1ddd759d0131d269c0abf395b5da1381e2249f3d773327c3d89870ef5a",
+      "bytes": 32408
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_11.jpeg": {
+      "sha256": "3a7080d631bdfec1b0ef20dfe7c68753d236a2e6b8f280e8181c50dcd07bf3e0",
+      "bytes": 39870
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_12.jpeg": {
+      "sha256": "2d7e3438ae74e76822e40f0355c4ab34366b3232f39c9e375762355b157271d0",
+      "bytes": 36031
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_13.jpeg": {
+      "sha256": "807b1b9cb533b52bcbd3b9843eac297453c82b255dd9675b183ae3b0863c910e",
+      "bytes": 22544
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_2.jpeg": {
+      "sha256": "4a2df63e2e8971ae38abcf8831d7596c5e9de7cc46f25310bd8a155c199ccd7c",
+      "bytes": 72385
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_3.jpeg": {
+      "sha256": "34e43db9b4de1d8d71a24876eccbcb9e60bee156a9cc02d5c17b330510e9e9c9",
+      "bytes": 55099
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_4.jpeg": {
+      "sha256": "079b92bae417a435b863e5694e97047d35bfb4333560562f899492b13a712e37",
+      "bytes": 48036
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_5.jpeg": {
+      "sha256": "12511e87ae408da72d67b954d482c0cf3c23c3e5963961391016f373d518cd15",
+      "bytes": 50436
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_6.jpeg": {
+      "sha256": "ce4958bb2370aed23b587003d3ac2cb2e0ae9789138ad6c92fc4e3abe0456316",
+      "bytes": 52474
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_7.jpeg": {
+      "sha256": "68843553e711d413d7ae7c8777564acec0a9f7fa123da96e1af1e31f43969b84",
+      "bytes": 61100
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_8.jpeg": {
+      "sha256": "4e3bcaf3e44e7c2aaa550c4e215801b78a9c46d80977059aab685d15e3e49dde",
+      "bytes": 127297
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/0_9.jpeg": {
+      "sha256": "ebee51ca73aa7c644ee4f6e32933b4eb8acfbb5d8d767d3a92963b29ed4958aa",
+      "bytes": 79576
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_0.jpeg": {
+      "sha256": "d18e9424b482726951b29874cb78313e710575ae05012e6ad07fabbec6881e11",
+      "bytes": 132625
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_1.jpeg": {
+      "sha256": "1248f116e20c190071a3adbb42a126002ba137baa815547914cd2d8c345d0223",
+      "bytes": 105200
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_10.jpeg": {
+      "sha256": "cf08ee1e449c9db08cc9236bc9ed1e9b8d49e088f7558bbbb2bccdac351b540d",
+      "bytes": 39023
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_11.jpeg": {
+      "sha256": "80cd893cef13afb7993343ee2a730196028dae58bb0e207bb9457897594e16ba",
+      "bytes": 46816
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_12.jpeg": {
+      "sha256": "4a6babe7c6e5a9344a0962800e389c4141b5cb659af806562f0fd01b7d3189e9",
+      "bytes": 39129
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_13.jpeg": {
+      "sha256": "064cbe9b2804a5325ac049f1b39cb51750cdd1fbcdab4a6f45a9135b479020b9",
+      "bytes": 18453
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_2.jpeg": {
+      "sha256": "00cdc0043ca3fa2467db64af005d775fd1fa97c32d9a1dec43ce3eb6f76dc60b",
+      "bytes": 82364
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_3.jpeg": {
+      "sha256": "3111a16cf42e9ff639d40f2118b31636dab6adac07ed9d67e513bb95b5fb7902",
+      "bytes": 57517
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_4.jpeg": {
+      "sha256": "f8da515c8e7ade79dbd229a4adb868ad3d831e37f1053b9f67b7528c710e984b",
+      "bytes": 53953
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_5.jpeg": {
+      "sha256": "e0ea151230837198e93fc603027559d7bc0514a312f0939343951fd5be4a447a",
+      "bytes": 51557
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_6.jpeg": {
+      "sha256": "fb41db474a71cda46e3cf5c6d11ac24ec7a782569c7b929e98ca09573a84f414",
+      "bytes": 52530
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_7.jpeg": {
+      "sha256": "8a08e3f9defe8df7858390e2700373081b948e46647c5783542d0e1e82814b38",
+      "bytes": 57827
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_8.jpeg": {
+      "sha256": "c729543c111767bda72f6c6513e086d103ce74f41967a139a443abf1c5302da7",
+      "bytes": 76974
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/1_9.jpeg": {
+      "sha256": "3b6cdc3de54575efa1c53bdcbcb62260fef25d9497687f0027eb195ee40e910c",
+      "bytes": 62429
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_0.jpeg": {
+      "sha256": "dd145e12b26fe6b0c06f2a6ab2fab47c779a1a0b38476e2a1dbf50218e080a05",
+      "bytes": 65226
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_1.jpeg": {
+      "sha256": "dc79b78b391db9d298c714739d540e4da371eda5b569f517c144b7167d9ce02e",
+      "bytes": 66474
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_10.jpeg": {
+      "sha256": "5e33f491caa1520504da9077894ac24ed24005294573007337c8bc3d60c3096e",
+      "bytes": 39665
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_11.jpeg": {
+      "sha256": "21e75c3c30bb449942ea24c8189a678e0fcf3a05a10fe6ca1149a4215a374bad",
+      "bytes": 46254
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_12.jpeg": {
+      "sha256": "47d36d6fd2f84874a5ce69a31c7859642350f1d364a61496f8e36b0f14d0eb70",
+      "bytes": 42327
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_13.jpeg": {
+      "sha256": "656a17e6814b6c7fe5f674bd497ae2eb72416427280d1a1a9482e77866aba3e8",
+      "bytes": 24155
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_2.jpeg": {
+      "sha256": "f2ab597fb7f7a263e078013a0fbf393c1237b49cf5ef7e4f98a86618e408f667",
+      "bytes": 61569
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_3.jpeg": {
+      "sha256": "5e3afe9a6d25c824360a905623cf013227ae12786da6c0e000610e570cf0ab88",
+      "bytes": 53023
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_4.jpeg": {
+      "sha256": "e02dc017c133a37da6603c5ba3e19a8304c5cb3fc064ba446c5828c105d5d4b6",
+      "bytes": 54173
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_5.jpeg": {
+      "sha256": "b30e69b57547eefddeb25299a17b20a08fe77cbfa288b6825fbbeee4e218ada5",
+      "bytes": 47694
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_6.jpeg": {
+      "sha256": "f317bd4ec4f8be96e25cdefadb32af37dd2197a199c6b9604f8ecc76807612ed",
+      "bytes": 50305
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_7.jpeg": {
+      "sha256": "a06da95c06339b933dc4b0bd8327e1ef6b3c7a363824218e09f0df522522afb8",
+      "bytes": 38194
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_8.jpeg": {
+      "sha256": "729ce359127520de2842f56637ecd3b9cb17da6f51de07336c82c4dd7e6a672d",
+      "bytes": 34478
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/10_9.jpeg": {
+      "sha256": "52ad028d402d2312dde1f72c642912f3e854af36ee11b7b11bae08429ea2e434",
+      "bytes": 32333
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_0.jpeg": {
+      "sha256": "76034c4f0d3c289a80b70a5f86ee73a18c8dd5cd64ab28c5e125e52d4ca21b2b",
+      "bytes": 49489
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_1.jpeg": {
+      "sha256": "55e0bc1cd444a8593db66421b2386a75b3332a76393e954212f02b79fe702984",
+      "bytes": 68564
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_10.jpeg": {
+      "sha256": "ae7b70b701921d544fc7246245a6e873e39fdc68eb1d20fd25a9a7a94a84e4e5",
+      "bytes": 49449
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_11.jpeg": {
+      "sha256": "ed868879e62e8b44c9e47b3028b2bef5ad901825c092aecdd2a826b147b7ac47",
+      "bytes": 41428
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_12.jpeg": {
+      "sha256": "6b9373ce7dc9d59baba637bf9406d90b261b4de1c659fb8ee9701366b95dc887",
+      "bytes": 40124
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_13.jpeg": {
+      "sha256": "4fd74d8fc5aeab2a7be6ecb9a5b1fd39508e39d48fd63d27e58fb3a567c9f8cf",
+      "bytes": 21755
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_2.jpeg": {
+      "sha256": "c6dbdaf668bf1ed1dc08fbc1371a625e6239388a8bf09017f77332a1ef8f36be",
+      "bytes": 72961
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_3.jpeg": {
+      "sha256": "227dc9c1ab45aa440fdd66f1782a003f361689a1ec24d74a8d2cbe7e1d694e59",
+      "bytes": 59598
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_4.jpeg": {
+      "sha256": "93c098784c1a6b4cac24245465e5f1497b1ad14cd654d7f67d7795c7d933c0c2",
+      "bytes": 57783
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_5.jpeg": {
+      "sha256": "8d6f139c0836731de4c2c7a7446c03ff4c6f369a58e3b9712f4f6d4ead52ed68",
+      "bytes": 49622
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_6.jpeg": {
+      "sha256": "89f271a9f2c57bfde30893c7217dd90936b9fcb340e27e88c8c2d21dd2097122",
+      "bytes": 64024
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_7.jpeg": {
+      "sha256": "87d7c37a212e452e13d9bed27db18c3c6b6e4c27e098d5e5d84003930179f4dd",
+      "bytes": 38390
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_8.jpeg": {
+      "sha256": "c5615ecdda199248b545d2381ee71eedffb4f71d5fbb1809f1ae93254a63bd36",
+      "bytes": 33386
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/11_9.jpeg": {
+      "sha256": "538fe87741f0e672db60f71043b238555352a2a171bf93dc409c94c9dbf4f4f9",
+      "bytes": 34656
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_0.jpeg": {
+      "sha256": "51a5e0bde50e19fef22d298085c634b26729a7a8273ea7af6afdb10f468e1154",
+      "bytes": 51199
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_1.jpeg": {
+      "sha256": "63d14b705af22a3113d05160d828ed507e3600205bf7deae6f85f46f795aa1ca",
+      "bytes": 58698
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_10.jpeg": {
+      "sha256": "74faaa485dbcd3e76c93532295714913ff376ae853d756990ff2413ef888bfff",
+      "bytes": 53280
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_11.jpeg": {
+      "sha256": "29a69ac8866ab930daaa731381f985528e1cb085ed798eecdd1460a515db0d94",
+      "bytes": 39910
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_12.jpeg": {
+      "sha256": "cc5245f6166dc78bd24a83118ee159d3ac4e4f519fdf3fdd203a00d7308a9ddb",
+      "bytes": 39111
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_13.jpeg": {
+      "sha256": "0008527aff2bbf38d18f119baa2baa160820ef819f8646ce09d5f9d4c86e9959",
+      "bytes": 19877
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_2.jpeg": {
+      "sha256": "b00877d28cb1b7161bf20fcbbd2af53b38affc7ffddc0bb9f65a91a8bd54bd33",
+      "bytes": 52361
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_3.jpeg": {
+      "sha256": "12ce4b188e76c6f34436031039d04756b61a751c3403bf7a26ec4b11a08be3b5",
+      "bytes": 56386
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_4.jpeg": {
+      "sha256": "cbd25777d35532175559c2f72dd633e1b56b872a92dfc8b9645951b1bd8ddf66",
+      "bytes": 58397
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_5.jpeg": {
+      "sha256": "56fd96d4263c98018aa55075276775b861c3fa19933789373c644a2d78e461c9",
+      "bytes": 50847
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_6.jpeg": {
+      "sha256": "d367a04a8952227e7ad534a49b002d2cd793c6e773f046c6f46d94754db0ff6b",
+      "bytes": 59467
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_7.jpeg": {
+      "sha256": "c2d5cc483c99911e26d7d458a4e60295f609c278d381e6cd8444e3967fd8650a",
+      "bytes": 35459
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_8.jpeg": {
+      "sha256": "4796d9ae40ea0041fbaf1644667beb4dfed7ed119268b710c2fe147f4381fb5f",
+      "bytes": 36491
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/12_9.jpeg": {
+      "sha256": "88a857891bc289cf357a0aaf946194878d8c17df385382a933132e7941513eea",
+      "bytes": 36854
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_0.jpeg": {
+      "sha256": "5f15b6b72816f88363a5f300fdf839e131a1297f5463b1af9b3340f91e66b964",
+      "bytes": 41252
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_1.jpeg": {
+      "sha256": "8ec1f748333ccadae956f1132a88eef7818e259665cf3f6633c3034ba4b1b8b1",
+      "bytes": 45577
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_10.jpeg": {
+      "sha256": "0f05d9b050639d02a8cd5483e20be7c4987749d01efadf359e5dd304a2f37906",
+      "bytes": 71751
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_11.jpeg": {
+      "sha256": "615bd5a3126a716fcc8f95f57693f8e88106b05829b7f8274ab8faa9c581dd0e",
+      "bytes": 45059
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_12.jpeg": {
+      "sha256": "895525814f1493c133007bdd66982b1a5b2bbef5208d72e5db2eb527eb6753e3",
+      "bytes": 45175
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_13.jpeg": {
+      "sha256": "650aa49d7e9de2670a8634260a91aa47309496b83903b2775021d27cabf3bb03",
+      "bytes": 21625
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_2.jpeg": {
+      "sha256": "250b470fc77dd7ca82bb7b9921f37fedb708bd1e0c8d917b071de9bb0366d3c1",
+      "bytes": 47947
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_3.jpeg": {
+      "sha256": "a8a6b71ff737c54f9332f704e7bb8450bf669ed101fc6979ff682206e977cfdb",
+      "bytes": 50550
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_4.jpeg": {
+      "sha256": "dc5be3a64a6e594644731843f10bbe5dfdea3cd2bbbc75b9ce3c090c66383d7a",
+      "bytes": 55568
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_5.jpeg": {
+      "sha256": "cbb4f2f481eb1f174a57e3276c494efe27f663617cbcedf8c6f3e03979604a02",
+      "bytes": 54543
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_6.jpeg": {
+      "sha256": "042e3d772b0c2504fab2500974ca77dfc06faf6312cfa87ed61c0f15de3f992a",
+      "bytes": 49209
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_7.jpeg": {
+      "sha256": "05200c3350af015afb1ea76590174313aed1ded532bee669dc108ae4636d396c",
+      "bytes": 45446
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_8.jpeg": {
+      "sha256": "1fec70efc60f58623e1ef955e8ccacd5fae7be34e92a1147ddaa6275c7ecba36",
+      "bytes": 34638
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/13_9.jpeg": {
+      "sha256": "ad41389d6908e6ae35dff70cda2c1a8b20c2876bacf1134419d5796f198ee644",
+      "bytes": 39483
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_0.jpeg": {
+      "sha256": "c2bab29d2fd9377cdb9f0c2c94a8fb92edfe95b20096bcfc028395d42f8dccc4",
+      "bytes": 38021
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_1.jpeg": {
+      "sha256": "11d0a09ce90c32a7a5c2d199bdcbd0356f46cdffc77d83cf4fb5ca2a0ac443b8",
+      "bytes": 33863
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_10.jpeg": {
+      "sha256": "b0328b36518b2083afb4af452c2867b0832d4994fc84637ff802f25630ee336f",
+      "bytes": 70606
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_11.jpeg": {
+      "sha256": "1fd00b9ba9d4d28f698d3158157acd22cbceea309c634c991105429a65f8a5d8",
+      "bytes": 60215
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_12.jpeg": {
+      "sha256": "e4f58b5b224e1649e4ef51f2b3cf9a3e8c80751cca191492c933feb991c1a5a3",
+      "bytes": 48373
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_13.jpeg": {
+      "sha256": "6f3f0bad0bc9c47246d8756d9618ae75a18ed69e48aa8587146a85cf4ded8466",
+      "bytes": 21663
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_2.jpeg": {
+      "sha256": "373af05dd925631fc591ebc1d14f37d2e9815d7982ddc1c823c18bf63b22e10e",
+      "bytes": 44850
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_3.jpeg": {
+      "sha256": "bf172792c7d27a38085fe7c2361141b558ae2972f32006110aa71f948862edd2",
+      "bytes": 53978
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_4.jpeg": {
+      "sha256": "7e6de41ac874c68a98e55d8778af386186f33db1cac2505f5e9f67f7c7a0baa3",
+      "bytes": 48655
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_5.jpeg": {
+      "sha256": "cd4adf9b7c6886d5d2a627c25b4d2510f9a5f0378ad63ecbbf0a5587d3d3011c",
+      "bytes": 45387
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_6.jpeg": {
+      "sha256": "8b12323fb89f6f7ebe616a97e84681b4a53ab7966d0085df32cfaccfdfa5fa2f",
+      "bytes": 46908
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_7.jpeg": {
+      "sha256": "52711baf83446ca0dd4156971d29b2ff007041a5bea2486fc879feb79dee89ad",
+      "bytes": 46100
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_8.jpeg": {
+      "sha256": "0c5fe499d089c72327240609c204543b2bcf05487f5130f7fe6e8f98ce585e17",
+      "bytes": 40048
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/14_9.jpeg": {
+      "sha256": "32fb52ce1b210bcb38f0ef523783e11fd8520a197795e72eb7c31d5d2d20ccc7",
+      "bytes": 35174
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_0.jpeg": {
+      "sha256": "c8416afc644e2d5e82e84b0e8ed44539992a9ae69967df5a3a7f65c3a40648ec",
+      "bytes": 40148
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_1.jpeg": {
+      "sha256": "65bd5bf503443b0d48fc322ae6e2920985be9ad95403d70111a9e557d77fde4f",
+      "bytes": 39612
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_10.jpeg": {
+      "sha256": "156af90dabfecae9eae2f85e452379de66ed370b5b1ca8c76bb696ab689705b8",
+      "bytes": 41322
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_11.jpeg": {
+      "sha256": "a558f35277569bc76edf0dc2165e0f3dc7372e1eae1cf3f2ce7fbc0b15b5f3b0",
+      "bytes": 93214
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_12.jpeg": {
+      "sha256": "14b055be157a9369e132be0de3917e41f940eb8414b21dbc2beeea5f74918c39",
+      "bytes": 54345
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_13.jpeg": {
+      "sha256": "931b882527cbd07d27632f0be377d291ad4c676afac511a5e1b02c941acb5a00",
+      "bytes": 24655
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_2.jpeg": {
+      "sha256": "a39512ee09fdf91dec2ebad7282c91f458f98ff8d67e22c7d0b2d8e951ba1f81",
+      "bytes": 41246
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_3.jpeg": {
+      "sha256": "a275ab0560368c307eb14b04ae236aed300c08cfbb6ad964de375f5ea80a66f4",
+      "bytes": 41475
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_4.jpeg": {
+      "sha256": "47ff4acfa7301d16b8f618603de906950240f1377ef20b1b7d1e041d5c4f1d77",
+      "bytes": 41026
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_5.jpeg": {
+      "sha256": "bfa22b6b4b4f48ff3f25e636e596d321ee5d09651930a97f02a4d630dc80c0a3",
+      "bytes": 42518
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_6.jpeg": {
+      "sha256": "f033043ece6f1fd040214e3816a75080bfbf7a80a01f60133fda7fa3b43cebd2",
+      "bytes": 44724
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_7.jpeg": {
+      "sha256": "fdd4340d59c3280a44f6c7245cc32f916eeec2d6dd208ab87b6dd4e23024a3e1",
+      "bytes": 43024
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_8.jpeg": {
+      "sha256": "16577ea7c355bfd48282f3e6523546368fac7505663546360c58c83aa4d4ca2b",
+      "bytes": 42663
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/15_9.jpeg": {
+      "sha256": "7e9f653b0498fdc3fcd13d91b5bad579b7b2471eddcba54bd11aa8e0a67a8ce6",
+      "bytes": 36784
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_0.jpeg": {
+      "sha256": "ae96ebcfecc7d89a7d8ffe49bebc6bafa137cbb58d948324e4fc43ef3c6f7bfc",
+      "bytes": 33871
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_1.jpeg": {
+      "sha256": "0005d64544723d749d023501d508edeee528b2d9658e581258e6bed6209bacdb",
+      "bytes": 32691
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_10.jpeg": {
+      "sha256": "db4de89dd926bde74b75f5c8f7225424e93180ac8228e833ec8f24fdc698d41c",
+      "bytes": 34653
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_11.jpeg": {
+      "sha256": "0f36a5a73f0420580671b189e7ac02254c5d3505512357f9a25eedf8ba435fde",
+      "bytes": 55581
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_12.jpeg": {
+      "sha256": "9842bab77de16a64c9a10ff15c6ad8ab8d2f5e8b16250fe5933047d01bec4c09",
+      "bytes": 94295
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_13.jpeg": {
+      "sha256": "50f95680fd3bf701fc2404f84fa3576de3592d68f1ff1f57ecb31ca0a9594e2d",
+      "bytes": 41158
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_2.jpeg": {
+      "sha256": "187355fa968bfa7f6bf038dd52e754cdd65e65964736aa25065eb11ab2e97897",
+      "bytes": 40846
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_3.jpeg": {
+      "sha256": "8a6606342980e8ab1dc473f90004d5cbbe80cf6c4f66ac1383bbb7a165158f5a",
+      "bytes": 38688
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_4.jpeg": {
+      "sha256": "e883c28f4dfe9ca4c93153d18ee1617624cb6dbe7b38bb4977ab078469172d8c",
+      "bytes": 40901
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_5.jpeg": {
+      "sha256": "f8ae6d73b9aed1196c6707a6eabc6188d3fce43dd349a8206b01f99733f4a6de",
+      "bytes": 42860
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_6.jpeg": {
+      "sha256": "8c5cec01a2dd8693fcaa4d377e870ea04407ef9cee137f378166d7dd546458c3",
+      "bytes": 44164
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_7.jpeg": {
+      "sha256": "c23fbbd621796cebc07783c3603bde8db74f30eadc06b5dabda791d67d3058b9",
+      "bytes": 36198
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_8.jpeg": {
+      "sha256": "2bc491985e048bb32f9ef9d973da7a2099164866881cf5db88d52bc61161bae0",
+      "bytes": 35487
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/16_9.jpeg": {
+      "sha256": "b1622ce8ba85b21fdc109664ff5d7b7a8dd1535626c07605b0bab46966ca6e80",
+      "bytes": 41542
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_0.jpeg": {
+      "sha256": "aac91e334f9a97082d2228d406c9609c7f7938f5aa8dba93e41f01a1158ab4ab",
+      "bytes": 33620
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_1.jpeg": {
+      "sha256": "e41f6476394bf335db83436bd13e6c5906f84fa6a2950194b47951fbf07185f4",
+      "bytes": 28359
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_10.jpeg": {
+      "sha256": "b3815e683d13cfde806dcbf689a95317f51493cc45fb0dcf29ebac7cff64bb38",
+      "bytes": 36181
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_11.jpeg": {
+      "sha256": "18e429fed2aee830b5cb9bbce180af2e1015bfafcf6356886644f07679fa6be9",
+      "bytes": 35788
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_12.jpeg": {
+      "sha256": "bf96b9c2cbdabbeb2684f1e9145ed012822056bfc02174454b2997e63ed23c62",
+      "bytes": 97541
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_13.jpeg": {
+      "sha256": "3dd607d0ecb919c4dd46bff427a69f0214dc2a3acde1a64301b2fe16ab6e8fbf",
+      "bytes": 40554
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_2.jpeg": {
+      "sha256": "8526a6957c809bcf712624b8412e49b6aeead5ed95f1fe38e5f2e67809456ff9",
+      "bytes": 35301
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_3.jpeg": {
+      "sha256": "c150559f037a532f77426244dcb0346b90fea15e7d6f1bba09c0cabac70e4320",
+      "bytes": 40783
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_4.jpeg": {
+      "sha256": "2e217a9f63027a2240c0235724a1bd0403325b126f51e3e9a045c36079522de9",
+      "bytes": 50111
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_5.jpeg": {
+      "sha256": "cd06b0984b3c347e671b9ff0b5d394e2d3547569ee45b5b7c35339374ac53221",
+      "bytes": 43890
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_6.jpeg": {
+      "sha256": "f340599031808e9628efcf70e790e0192d218c5726068beb4877a05ddf85e5d1",
+      "bytes": 40601
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_7.jpeg": {
+      "sha256": "87878579bd599021a5f7b78c774035b61a64afb5ced2aba024bcdeff1c8ee437",
+      "bytes": 42189
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_8.jpeg": {
+      "sha256": "f799f039387ae9266fe4aebe4c18f0db90bf25fd7d8e7011910e4e679cb37162",
+      "bytes": 37361
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/17_9.jpeg": {
+      "sha256": "d58111df121bcda1200722132164617db74b6f427a2064b4ceb62bace03e9694",
+      "bytes": 39935
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_0.jpeg": {
+      "sha256": "9e1cde12d0debf0145258c5e2b0bcfcec2af8f5c5c0b17e6d02431de97c6181d",
+      "bytes": 44435
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_1.jpeg": {
+      "sha256": "f3d892a1d61dca2027c0cf6b708fd7ba3aecde65400eaaebf89fd82a3a1d45e0",
+      "bytes": 34848
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_10.jpeg": {
+      "sha256": "4ee64b0a25797e216c9d5abbcf78fb978ff3a21b87c04bdbd82b0985f4eb0323",
+      "bytes": 37690
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_11.jpeg": {
+      "sha256": "ebc7c68b5b90e7e0088ba232f8012c61510fb345697bbcf646cf974728cb1207",
+      "bytes": 91824
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_12.jpeg": {
+      "sha256": "59f83b3df9d151698cde7ea73b5df0649ff20cb21cd481bcd4ae6def39baff10",
+      "bytes": 156685
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_13.jpeg": {
+      "sha256": "a97c7d71f663478ea2727cba5f3c2c4862b5ae273f1e1734a778953f9f71c09b",
+      "bytes": 68365
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_2.jpeg": {
+      "sha256": "f2fa7cb9145d80231d91a8e22ebb10befb358a996b2c3f32261780078f289d3b",
+      "bytes": 31748
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_3.jpeg": {
+      "sha256": "621d32eaf1cc163df147b0572c44cf39e4e9f8507ad2f1b2bd6e6b234df33d44",
+      "bytes": 37440
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_4.jpeg": {
+      "sha256": "0094624f89e62eb6c27309f00d59afc38f44f566dfdae5601bae101b678c0d06",
+      "bytes": 51743
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_5.jpeg": {
+      "sha256": "156579a9ee527ea245f6bb4cbd6cb829cd6d7cf5b9134bd15a004e3257155c4a",
+      "bytes": 58636
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_6.jpeg": {
+      "sha256": "fc25168d659f8e11b6f2556d880e65c6ea1a544a9c61cedebb9d6bab9e9ea98b",
+      "bytes": 89512
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_7.jpeg": {
+      "sha256": "0c556a2557d7af9d5c3dd028bf38bee9a66abc8ce624447e4ca8f2944e3c78ed",
+      "bytes": 40048
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_8.jpeg": {
+      "sha256": "9f72acfe9ddba4fc7588eaee7698ceb1777d661dd177d50d8e2688312ddb4f69",
+      "bytes": 38424
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/18_9.jpeg": {
+      "sha256": "c245c67beb19437d2ef98493df9e54e648da702c695080c3586b0004cb22011e",
+      "bytes": 39758
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_0.jpeg": {
+      "sha256": "5c9e846b1c427068ba0f20eb7237007ff3f7fb93e45ceacb407bd37138feaf41",
+      "bytes": 95302
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_1.jpeg": {
+      "sha256": "4050c8afe3bd84b67b60380a0b7339e032828b46a0a407c9819841952457d892",
+      "bytes": 39763
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_10.jpeg": {
+      "sha256": "16fa73ce5a95c18686e13938c092ffecf9e4fa5482a7208aa9d260e523de2dc0",
+      "bytes": 74636
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_11.jpeg": {
+      "sha256": "df993c4f6c3b314e358b61ff88531eb4254102c49a0e4b5d724347231919b0cd",
+      "bytes": 102414
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_12.jpeg": {
+      "sha256": "0b0d6e1008a85e88d79b140a3dc349863a0ab17b0d915fc8ffe7e1d981346ee1",
+      "bytes": 83915
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_13.jpeg": {
+      "sha256": "ca3faf9bbb330fa3365f43c11cadd32db9a9a5b65e874467864450efe9e7009d",
+      "bytes": 37674
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_2.jpeg": {
+      "sha256": "5feae40fa080d2ba50479e8cad7887defb25d6e3510e2400c37acc6da8e9536f",
+      "bytes": 34624
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_3.jpeg": {
+      "sha256": "a04b53106ccf32eb918878f014ef880ef28da1878d5f7a23780607dabfe256fa",
+      "bytes": 40668
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_4.jpeg": {
+      "sha256": "212c072084f4c945a28fce9436f529d1223710f60c23c476304a25d37d89ed2a",
+      "bytes": 65916
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_5.jpeg": {
+      "sha256": "d905a1dd3fd705bb16fd99413b3b31d1eb728556bcc35df2dd77dafc49f9b3b7",
+      "bytes": 84383
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_6.jpeg": {
+      "sha256": "f6435682c083339315bfe8c0dd393330d94442be24ec3757c8be176cea2ad2a9",
+      "bytes": 74450
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_7.jpeg": {
+      "sha256": "f430032a0f7c751ccce7d2e711f8c702a7e7cdcb3c5dc30327e938442b1912cc",
+      "bytes": 64458
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_8.jpeg": {
+      "sha256": "b2ce9e36271a65788a0088c720bc3b1ee67d247a30c487bb6a33f2cc9a2327ff",
+      "bytes": 40188
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/19_9.jpeg": {
+      "sha256": "47bf69c8e565d4fb24a2e1d2700c66eda52ee4ad06c5b3c98c70123ef9b897a9",
+      "bytes": 39403
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_0.jpeg": {
+      "sha256": "9dbd875f423f9b8910fd384348288f8efdf2481ef572d9012b342c70a0d78280",
+      "bytes": 125750
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_1.jpeg": {
+      "sha256": "41bc5230bb0dd7d1c7594e3c3d235db8f03741e607731b9a630e212faa0ece47",
+      "bytes": 104705
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_10.jpeg": {
+      "sha256": "1a0f4d3ef8ee62e3cb644ccc84a08a72a16b0ea60b6adad705b5d7bfce14b273",
+      "bytes": 41977
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_11.jpeg": {
+      "sha256": "81612fab6ca3bd756dafb2400a5f458516560e024edf594f61692679526e2c14",
+      "bytes": 37906
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_12.jpeg": {
+      "sha256": "fa9aaeb535e9dce6a3cdbbce2a3bd347c1a55f3f1e09888c987fed30c001f222",
+      "bytes": 38093
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_13.jpeg": {
+      "sha256": "19b75ef5a30e0168c950286f3c46b4a462fd1f1eaebcd2e0d7a4f3bf17003a53",
+      "bytes": 18487
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_2.jpeg": {
+      "sha256": "038e9dedea6cb69a8cfaed109232207b345cfa132bcfd25a5d263adbd1fc58bf",
+      "bytes": 90020
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_3.jpeg": {
+      "sha256": "3189a9921142c979dbeda18e616fe6ae3d1d04067c8df97f0ad9cad95c1cd2b2",
+      "bytes": 56570
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_4.jpeg": {
+      "sha256": "fa5ae7451fd7f34f0db6afd9370bb695c7b4cebdee464f45451e5dd31faa5887",
+      "bytes": 56465
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_5.jpeg": {
+      "sha256": "ce56a05829a41150ef7fff1b93237c476190df3d2f9414d375a387f8f5fbe96b",
+      "bytes": 59111
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_6.jpeg": {
+      "sha256": "a31538dc766e91060fded29c5da0ed6c7638b98d732a8e1ca00849bfcabffab5",
+      "bytes": 54014
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_7.jpeg": {
+      "sha256": "695e27967c308c26e68177aa0e9357e122cc1a5e15dc9537cc72d382c510e688",
+      "bytes": 57779
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_8.jpeg": {
+      "sha256": "f86fa2e9028d6696456f201d8c5c9fbe6cafd2007538d1d2a56ea5bffe6b5f4b",
+      "bytes": 62842
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/2_9.jpeg": {
+      "sha256": "8c06338b8f3ce7d2e8aa8e7632e7fce2981db5a6e2b66e15a46a471c3367f7a6",
+      "bytes": 47181
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_0.jpeg": {
+      "sha256": "3f5d65f0a0ade414ec7685b3db3b2a9694799e46f3dfb2862905a1776826e926",
+      "bytes": 120489
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_1.jpeg": {
+      "sha256": "a5b188aa2cc3115c0b635e0a19caca8952ebabca4d41545a803f7868891e20fa",
+      "bytes": 57269
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_10.jpeg": {
+      "sha256": "3095939048652f148b3ed40a6d803001efbb73abc425b1abe14443566e85a298",
+      "bytes": 66036
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_11.jpeg": {
+      "sha256": "fbe0ccf6497391ab2eb0220cc9fa36b1f1133179b35e670532dfdb16c3fa0189",
+      "bytes": 94044
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_12.jpeg": {
+      "sha256": "6c1bcff4ba65f35a1abc5bf34b0d6a3f01679f70ead7deef33d051472d549991",
+      "bytes": 59090
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_13.jpeg": {
+      "sha256": "0a8f9411c96a5891607ed645e3f3fc97024575818207e47cd1741d9b4e7f9ea4",
+      "bytes": 30502
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_2.jpeg": {
+      "sha256": "e3e4df6842b0ad5a45ff9b5286e927fe39b3b1d1c752577c9d711c9e5700c4f4",
+      "bytes": 35644
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_3.jpeg": {
+      "sha256": "155c98fda2c219595e323a47a7821099e8c692c5345d93231f73eaeec0d2f7f4",
+      "bytes": 39034
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_4.jpeg": {
+      "sha256": "a34eded0c7394faf9eaa34bdc87d42d9b68640ac200a7862fa2440a24aa94695",
+      "bytes": 58999
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_5.jpeg": {
+      "sha256": "e04c4064160b7f39af99229aeadb8a3b8cb7aab52eb7b20907941087f9d50bee",
+      "bytes": 66773
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_6.jpeg": {
+      "sha256": "c49038cb035f619d32657bf2db0810b33e1b270517ec4eddbfab9720ac9d6506",
+      "bytes": 54120
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_7.jpeg": {
+      "sha256": "f5d5b43c6e742198a1a91d030ccf6129786eba7ce19ff9b7a86c9fa871928cac",
+      "bytes": 40758
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_8.jpeg": {
+      "sha256": "88a046049afe4e1ca52725ddb661cff71f361a9b7440f450954e7313f832c332",
+      "bytes": 48536
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/20_9.jpeg": {
+      "sha256": "2699743db38c9f977042b04a1567cddf6fe6477638f028ea4d8a547c5ac78abf",
+      "bytes": 60017
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_0.jpeg": {
+      "sha256": "64d76fb278ba52313168dfa02dd3ac515e9381c1e0b2507871b265db31e99869",
+      "bytes": 57026
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_1.jpeg": {
+      "sha256": "2f893ce0a2dfb99438bbacca29a3e11b1de284e52ae80e85aec5957cbbb7fd03",
+      "bytes": 102591
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_10.jpeg": {
+      "sha256": "aabc639dc92b9d6830408e1f68cb54a3eb9013204f0db7c06e53fef7cbc76012",
+      "bytes": 120804
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_11.jpeg": {
+      "sha256": "523c4d99024c17a022383f4f847599cefbf049207c8fc837b93d9ebeb0d7cd8f",
+      "bytes": 119811
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_12.jpeg": {
+      "sha256": "4e71a5c9f42cac5aea1c33e791c3b848bffcf6bd42abd4f5e90ffc6e646bd7fd",
+      "bytes": 61770
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_13.jpeg": {
+      "sha256": "57125bb9ca2da9e371859be57717d01fed74fecd2c2fe090c0f8d30b263131c3",
+      "bytes": 26805
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_2.jpeg": {
+      "sha256": "bb147bda48db910fd6e63548035af86e2c8139ee8ce1bccfca5f3389a1b07b1e",
+      "bytes": 42151
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_3.jpeg": {
+      "sha256": "71bf054cf167292cb51f0cc7edaca2c6bf251ddb63939c3ef205eccfb65aafe9",
+      "bytes": 40737
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_4.jpeg": {
+      "sha256": "d90a4e86e07107c188f7d86ab01d4dae44d5366fd5dfacdc630f8efe5f73e3df",
+      "bytes": 43351
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_5.jpeg": {
+      "sha256": "a4ed085b817b471cc29b0ec909849a6264364fef85901bc8fb31fb7fdaf49bb9",
+      "bytes": 47990
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_6.jpeg": {
+      "sha256": "b3102321c31d92cdfd5d5ccad96b2a3163590f62aa4b3cd7cddfef3d16884c49",
+      "bytes": 44454
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_7.jpeg": {
+      "sha256": "d4e32dfa29d95f2a4b9776e0a1d37b8ca2f1b4b3bde59442778d3de551d0fcd5",
+      "bytes": 77763
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_8.jpeg": {
+      "sha256": "f883191aefe0f4a9cc93fedd90972267589cdc95d782f2da834dd13637169ce8",
+      "bytes": 105896
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/21_9.jpeg": {
+      "sha256": "87e08f2de1cbd73ccf7fbf6b924ecaecb220c462ee9d0f796185cc8f4d7d8de2",
+      "bytes": 113176
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_0.jpeg": {
+      "sha256": "b0aaa90015893275794a0e8f2f89127207231b69f55acd39fd8dabf12e7cc13c",
+      "bytes": 78327
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_1.jpeg": {
+      "sha256": "025731b1038c4e13440c7575ad18d6d946e14d48d3c6e3393b2320109f1b56ba",
+      "bytes": 113018
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_10.jpeg": {
+      "sha256": "4697740972d5e02af30bf063d7c85ec4b69460746ce776501eb07b2763fc22e6",
+      "bytes": 62152
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_11.jpeg": {
+      "sha256": "4745ce588e274a8c4d13c99e45f47b9670983efdc2f05abe497045c8c4607aaa",
+      "bytes": 59256
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_12.jpeg": {
+      "sha256": "ca3b3e063e59f1d1b12120f3f5cf4b8076bebd0ed3940578b4efcaae68ffcf47",
+      "bytes": 59126
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_13.jpeg": {
+      "sha256": "8d00c94546e6c709b2f48a1b8980786ef087cc5c696f531c203b8bd1ff556793",
+      "bytes": 29643
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_2.jpeg": {
+      "sha256": "8e5b8e84f8fc56e8d8e2195a828b7b8e4db5709107243a02e018d661f2d3032d",
+      "bytes": 132662
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_3.jpeg": {
+      "sha256": "02f4a814c2cd051e246e3103b888aabd5ccd05d94c05672cc8c5446f72f60cd4",
+      "bytes": 45039
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_4.jpeg": {
+      "sha256": "b67daa18511a6c678367b5f071fb38c5190510fbc1361e23f74626c8bde8afa2",
+      "bytes": 41548
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_5.jpeg": {
+      "sha256": "08a5a7394aa06533cdd991d58bdd1334b228e9b40902a495f9e9d0104288b5f0",
+      "bytes": 55312
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_6.jpeg": {
+      "sha256": "8fbd039ac0d9e4fa3c9bd271fdf318948b5092d0d07c23553df1bb1b785d2a5f",
+      "bytes": 54363
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_7.jpeg": {
+      "sha256": "ea38b73045bd358f70189527c9a26749358ea78f05e0b283e351bfc6d19bdbd1",
+      "bytes": 80854
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_8.jpeg": {
+      "sha256": "86ec735943e94beca4a0af5502348914d6d1e3ab424dccf37034d2136007d9cb",
+      "bytes": 94308
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/22_9.jpeg": {
+      "sha256": "47d654ccd281b65abf3922adbc79447d6c73254a224e5cf75c8152947529f10b",
+      "bytes": 64978
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_0.jpeg": {
+      "sha256": "560cbd0e5554c8583893babfde37d2dbcf57d891b8a15b918e6cdb84685ccb67",
+      "bytes": 85674
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_1.jpeg": {
+      "sha256": "f3ad2da29301157e8fda275bc962b0b651ef9c535c7b82887d8d9f92aa94e359",
+      "bytes": 76836
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_10.jpeg": {
+      "sha256": "51e41489bf620602008f98bb3a35832239fa32e73b9f28cb8e5a5f9acaaf67ec",
+      "bytes": 55176
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_11.jpeg": {
+      "sha256": "5b3f65944c59fd93f120d2ab5c8d4c2d28c239a7e913fb3f5aac14d166d53e8a",
+      "bytes": 51858
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_12.jpeg": {
+      "sha256": "00760389a016c8fd18e99ff01b4ad80b009b53ee53bf4e547585fecc63b42844",
+      "bytes": 46946
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_13.jpeg": {
+      "sha256": "39db9672b3b4affae2148ad688fa73d87598e585aabcf22ad6044ccd4a9f99da",
+      "bytes": 24217
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_2.jpeg": {
+      "sha256": "9e19c0982bef65a37cb708113d1bfc3e092a1c213dfab0348f65eafef1089258",
+      "bytes": 111136
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_3.jpeg": {
+      "sha256": "a46d81ae14e0a1d4e3434b75979b6e5631d7e52f2d80a7754416fd2e10adfaf1",
+      "bytes": 117700
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_4.jpeg": {
+      "sha256": "58254068efddf45af2750e7fd9deaca65488ea3578e985b36ae769254007e312",
+      "bytes": 60792
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_5.jpeg": {
+      "sha256": "56e5937a51eb3b96a9474fa71f8188d594e07f65b2ec4041d12f811fd0ce6ed8",
+      "bytes": 161352
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_6.jpeg": {
+      "sha256": "4d50bc4d3977471bf4ba83b883ec3f1bc3d8c9aabd8e832b731dba4b6337d182",
+      "bytes": 138620
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_7.jpeg": {
+      "sha256": "73b200bbae329941650d1288e283bc6d24b52521722883603bf31741f0374de1",
+      "bytes": 109708
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_8.jpeg": {
+      "sha256": "a68c566079cab24c56f070a53c911a5f3b141d7ef2648fb316524c8fb242f697",
+      "bytes": 108044
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/23_9.jpeg": {
+      "sha256": "5abca8fe8c6bd4867ce639a1d25ad4069bd7312a647ed51f2b892781f00404b1",
+      "bytes": 50204
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_0.jpeg": {
+      "sha256": "694de113257df02853bcb263b1e0189f98f823e46639358ac59d8d3c562e5aa1",
+      "bytes": 113016
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_1.jpeg": {
+      "sha256": "e679d93ff101eeffcf4e744f7d9910e713e348cbfdd49f38717f3d0aa8c324fa",
+      "bytes": 104237
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_10.jpeg": {
+      "sha256": "9f2b6410e6c26a663303d8d2c95555ea6b89031c0d9233efd08908d41a600e77",
+      "bytes": 45488
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_11.jpeg": {
+      "sha256": "295f9a659bb04113aca9f31a464873ffc93fb423c2318447c48bda45e7954e24",
+      "bytes": 45222
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_12.jpeg": {
+      "sha256": "bbc972cbf0ea22c3952b8144f2edd7dc850f7d1251ccaed43d1475bad968be47",
+      "bytes": 42683
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_13.jpeg": {
+      "sha256": "5fea60118c81b7053cbeae3b7635edf90065d42d549f6b0dc152171ef9edc100",
+      "bytes": 20036
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_2.jpeg": {
+      "sha256": "b8d0c3c53a836372b920ebb925ae1e61481d6fa5dfd7ed03cd727844133d1fc5",
+      "bytes": 88483
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_3.jpeg": {
+      "sha256": "eca1cccf18e75dbb31973a1f31b081a4bcb3ab3cceb8392bd0eb52d2d3b650bd",
+      "bytes": 61744
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_4.jpeg": {
+      "sha256": "b43f526cf833468bbd62872c3493ce2d508a9000c3f4c0b0d28af2898b7fe662",
+      "bytes": 66569
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_5.jpeg": {
+      "sha256": "1395f90fd553a58a1f7e8c7889549a1bce87e653ea30c117650091681f14a5d1",
+      "bytes": 67509
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_6.jpeg": {
+      "sha256": "456b82b40f07fcba77589d6ccdaf0c97f55995d7b05a7f62d132cd4e71797fc0",
+      "bytes": 50091
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_7.jpeg": {
+      "sha256": "f4146ae923d6aba46dcef3fa080ca1369a8538243ca5505b3553c4d254a713eb",
+      "bytes": 52189
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_8.jpeg": {
+      "sha256": "f089f4ed64226a46f832597f5c79810fdbb16d2c20021081c8ba50748cf8e4f3",
+      "bytes": 41289
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/3_9.jpeg": {
+      "sha256": "a42b077d2eb0770a6ee6d63e09f7ac7bf44fc0f24f0b34902b5c929cadd113bc",
+      "bytes": 40829
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_0.jpeg": {
+      "sha256": "635504f37f48731a316b41bc8e9a3ef5aa1d03c50446e5c7efba1229960d15de",
+      "bytes": 87295
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_1.jpeg": {
+      "sha256": "e0ced0a55a1b65a41a83a12f5118e57cb925ddb94df05c50410b3d3ac7dbf98f",
+      "bytes": 77821
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_10.jpeg": {
+      "sha256": "da36cd32aa27704f664e7b7d24bb8dc54a8fdcc798b7af061c84d18a899acc1b",
+      "bytes": 46343
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_11.jpeg": {
+      "sha256": "5f2760bd8f9f0f7d59806741299e2216a1b537ab735e364157aebbcc15bb2fba",
+      "bytes": 51542
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_12.jpeg": {
+      "sha256": "3165c7bce901bde38d8c1e340b0fb24772094f82368b1b4529635a71e80e39fc",
+      "bytes": 49296
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_13.jpeg": {
+      "sha256": "bd40802d6df85ff916811fd8f9fd4b97d43ba454ac41e3d59e78e54a77aac6cd",
+      "bytes": 24692
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_2.jpeg": {
+      "sha256": "c49725cfcad2d031ad171f49a2fd79db7300d7db3bb5840e52ffcf89d8c191a6",
+      "bytes": 75515
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_3.jpeg": {
+      "sha256": "87d5b81cc6d2b4d5a82f9f9bdd2b03cecc16fa05ce85a7c869de955f44048da4",
+      "bytes": 64627
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_4.jpeg": {
+      "sha256": "76154862b9c5b22e46155af2de9885cc67eebecc9b76bdd9e0e8d0322c9daf1c",
+      "bytes": 59173
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_5.jpeg": {
+      "sha256": "35e5473de42bb45aab8ae76cdde29ecb5b1c36e45c2e55f387f2cb4d9719c7ea",
+      "bytes": 65018
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_6.jpeg": {
+      "sha256": "11ce63be9da327f68ff12888a38bab3b891e7f1cf7f6b5f03c9ffbd90db8e1c7",
+      "bytes": 50270
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_7.jpeg": {
+      "sha256": "3a4612cecfc1b5ca64eb83421dadaf467d33e1bc775a62d0d00c0f71b2557c25",
+      "bytes": 42163
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_8.jpeg": {
+      "sha256": "132d024992aab35b710c00d06e1d427cf7e22e484a126670856e445d700ff474",
+      "bytes": 34593
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/4_9.jpeg": {
+      "sha256": "c4152b6f1e4733f71083cf1dc97db1bdf34b827a2688cbefc84f7b24393715c0",
+      "bytes": 41503
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_0.jpeg": {
+      "sha256": "e3f8efb9aa7a26db6361ed64865ad0a1163301d719d5879aeb23c009dda94306",
+      "bytes": 78395
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_1.jpeg": {
+      "sha256": "0fd46e485cfa30794d0d7e40adb4bebdf1795ad0eb9fbb19d97a5a0a0344affa",
+      "bytes": 89667
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_10.jpeg": {
+      "sha256": "4cdd2284967e0678eba96fd11edeb08a9583e2783e09650614349762a00c8fea",
+      "bytes": 41981
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_11.jpeg": {
+      "sha256": "a6ae79f23e86f5eba6cbc2b1f585d6e79d2214e2cfa293dde8fb1fe40843f20a",
+      "bytes": 39693
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_12.jpeg": {
+      "sha256": "0d708183043266e9bf2182cf6d959992efd851a8b6ecc1556c04a4ed07515683",
+      "bytes": 43288
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_13.jpeg": {
+      "sha256": "d28578b5a8437a8a9e252c20a464840fa5e5ddc9e0d230768c86cb53fce6fc05",
+      "bytes": 23598
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_2.jpeg": {
+      "sha256": "b555ff506597d6867e83a4ceb42f7baeb78e79fe3398ad7f9774b78c01fa8671",
+      "bytes": 74079
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_3.jpeg": {
+      "sha256": "7b31756e7b50cc04bc740be3269fb5a39b9e60744d4a5fbe5e1593f80a242dce",
+      "bytes": 101176
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_4.jpeg": {
+      "sha256": "8c51b97dd14d63e398cfbfedce7adb57fa9f53ac6fbf611c2e4c869245cc46d6",
+      "bytes": 62167
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_5.jpeg": {
+      "sha256": "d6d90139fbc2fdbca392b1ab9b6db3db94c893b96345d540aafb90013396518d",
+      "bytes": 56150
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_6.jpeg": {
+      "sha256": "26bc24800944bd0813b351d891312ff90817237d21ab31925bc432a61499413f",
+      "bytes": 46024
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_7.jpeg": {
+      "sha256": "4d324e60a525be513722dbcfb4df656377af043da523dd845ec0f324381fd22f",
+      "bytes": 35086
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_8.jpeg": {
+      "sha256": "277ef684eb92a2e597b90bed8d5ab0194ecf50cada377189a1026cc7071f02cd",
+      "bytes": 36432
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/5_9.jpeg": {
+      "sha256": "dbe92f382530f5aa2165a503335e508964cb0b49845925f31e3a70368e89407f",
+      "bytes": 32822
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_0.jpeg": {
+      "sha256": "a123d98dcae6c49cf7f953f16c8823b9bb627329844ddec13a7a9295e2277cf8",
+      "bytes": 84346
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_1.jpeg": {
+      "sha256": "fc3fb54a310174c2b4ea3d212d68c709933fd07a5cb6f2ec164e4b2bc356ed4e",
+      "bytes": 57580
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_10.jpeg": {
+      "sha256": "de6799d1588d32f2f0b18363afccfbed907894a30fb930155a0c3d4a2e40a924",
+      "bytes": 38001
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_11.jpeg": {
+      "sha256": "2cdc6a170cf365dfae3c6df9ad98bbf86f9049609e964e157c71c345fa67ce0b",
+      "bytes": 42244
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_12.jpeg": {
+      "sha256": "c1fd351b3dd054b5f7fe63e169ee4f4c58855ee06308333f625db12b781697d0",
+      "bytes": 40819
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_13.jpeg": {
+      "sha256": "6da8c68dfd0b5bf63e5c0a2bc66b52d132456307771a321ca98882bf45582f41",
+      "bytes": 22746
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_2.jpeg": {
+      "sha256": "efdbc5ccc7ac1279d856d396ab8623e5132a461fca8166bb8757718fa7d385ae",
+      "bytes": 54242
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_3.jpeg": {
+      "sha256": "2daadf45b5c71a6a8105445d7e6c0b445e68a110d7845ca68519dc1a93ab6db7",
+      "bytes": 115274
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_4.jpeg": {
+      "sha256": "85f357cb9e29b7a4aef6dd57f9dbd93380b5d164cfc87a1f4d9e6d735e544244",
+      "bytes": 73186
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_5.jpeg": {
+      "sha256": "12255a5a29b3be0785dbab18c96491b31e346cafb287f079b833420ba08781e3",
+      "bytes": 59229
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_6.jpeg": {
+      "sha256": "897e0a6868d27694136b64111f025e0b03ccec4f1652b341f149a0cb7a9b6dbf",
+      "bytes": 44917
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_7.jpeg": {
+      "sha256": "30d0f6b864c1cb549645273bf1a9e6a6bfa68e44c7c99ee4b974e002a615f181",
+      "bytes": 36313
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_8.jpeg": {
+      "sha256": "f0d10d2f94ffb1cd696f871aa322f42864dabf5f2edbc51a5bc1cad9034b3ece",
+      "bytes": 41527
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/6_9.jpeg": {
+      "sha256": "1a0a1037310bf3dfe4d5841123127aca9028c752d17cff46358b99ca29c203cb",
+      "bytes": 32650
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_0.jpeg": {
+      "sha256": "5f079c0a4c16abd47d35fafe7dfd8c4f462dd7b4145395f4e8defcdd8b611df1",
+      "bytes": 104359
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_1.jpeg": {
+      "sha256": "f6b0c17f1541c56277837c86a698c91eecdc5bcd4843f09005e2bddffbe08f16",
+      "bytes": 56979
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_10.jpeg": {
+      "sha256": "e860bb46902d2b485954906184c12e7caecce5137d470d77294bf13e35387ab6",
+      "bytes": 34417
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_11.jpeg": {
+      "sha256": "176b2b0aa68124a9e1e6a6ecd73660c56eef22a2067b53e2a70ee9dd26c5ceaa",
+      "bytes": 39593
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_12.jpeg": {
+      "sha256": "ce670ed73c6dc218d5cae2a66083263177fe6df36ad69be81f36108afa490b11",
+      "bytes": 46927
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_13.jpeg": {
+      "sha256": "194cad5a6368aed9c86a42e705d17fdbbf91f4d0d61cdab2bb7d43bf012a7a2e",
+      "bytes": 29314
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_2.jpeg": {
+      "sha256": "41f38db7cc18d846b7142198822bd17842faa6baef6bd84a17c220d2fd237c08",
+      "bytes": 56242
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_3.jpeg": {
+      "sha256": "4d4c20689ad422ef957233722e6b91904b35d576b4fe2dd0b12c54e7ad9f63b9",
+      "bytes": 60919
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_4.jpeg": {
+      "sha256": "f66e083cfa2b69b0bb180b5595ba635fac2221f6f5a34adc0e0839a6aa2d4f5d",
+      "bytes": 54807
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_5.jpeg": {
+      "sha256": "ec2cc4b8fffb376d9478bb9fa46f5c5ffb9553d93a453505274b8f7971f58610",
+      "bytes": 52881
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_6.jpeg": {
+      "sha256": "b0a10b74af251d1195948b0c633127e2522a0ee97558ab4b5c87c993e70024ba",
+      "bytes": 45316
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_7.jpeg": {
+      "sha256": "6fcd40b15fde8f0c6eaafff789a03b1114ccd44c14dc7936992631ed5d890911",
+      "bytes": 31772
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_8.jpeg": {
+      "sha256": "91cb823b5f5e71d8c3e2bba29730f5f4d1f448757750400b42b1abe78d911021",
+      "bytes": 28246
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/7_9.jpeg": {
+      "sha256": "e8124a4a2b6602c94ad454a897abbf114060bb9a6646bace09ce2928af6caff1",
+      "bytes": 31648
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_0.jpeg": {
+      "sha256": "ea9a1bbc0b91944f7e8e3f30c5e3f0985fcdfdf967e7a7fce5fb002045e276fa",
+      "bytes": 67744
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_1.jpeg": {
+      "sha256": "c3de52a8ab45d15ffc87979fb386aee2b0c064518ba2fe5bd694a8b820fc849e",
+      "bytes": 71345
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_10.jpeg": {
+      "sha256": "d03cece0a0aa5b31684a5bf65458f9df164eee3bb79017b97402c59db72cb0eb",
+      "bytes": 34475
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_11.jpeg": {
+      "sha256": "031105fe0f704bce41f3bc59a5db637860ec226e2cf8bd9e00d81f34a06e9e68",
+      "bytes": 59206
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_12.jpeg": {
+      "sha256": "03ce2aa9d128d1f91063b0a997d3db9964585c2ed95884fa0f176dde94067b9e",
+      "bytes": 51477
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_13.jpeg": {
+      "sha256": "0127e374412480ddcf76a9ad3c174d47e92c4ddac92dd1d8949ea839d3fe3fc8",
+      "bytes": 35075
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_2.jpeg": {
+      "sha256": "b72a27fa3d4b45e3c9b839980677d6d1ffa77e2fb1d48cb27d66bff79d0c0057",
+      "bytes": 60132
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_3.jpeg": {
+      "sha256": "e8c6dc6dab9e2bcf81d97a81c23ff592661935d95a315973cb75e5789f23c537",
+      "bytes": 61961
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_4.jpeg": {
+      "sha256": "6e988ed96e5f59f3d7e7c16ccf8c3acc7b6238faf3619737477a8e2ffdc540a2",
+      "bytes": 58904
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_5.jpeg": {
+      "sha256": "e9f9eaf3d2886d115f0861b0ddaef3d1a38696fb547967001912585416aba2dc",
+      "bytes": 49419
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_6.jpeg": {
+      "sha256": "0f743f475a02ee830cac0c96d73cce6d248d1204a0f067dba4012a65e59d72af",
+      "bytes": 41694
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_7.jpeg": {
+      "sha256": "575e463ead2a552c74d388a7a7bb139dc7f56da9d283849a37a8f1962dc34241",
+      "bytes": 32257
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_8.jpeg": {
+      "sha256": "1e6a7fddde077ebaf85f20c7b53b6baafe8af75135514f97af03c253a2bc8494",
+      "bytes": 28297
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/8_9.jpeg": {
+      "sha256": "a6ac2846cb9c0a8a6cb74ada159bbebf2f79ca7c98906d9896c0b66c5a9477ff",
+      "bytes": 28390
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_0.jpeg": {
+      "sha256": "051aa65108fbe67dbcbb1e7fea80f21688990e9bd908a76391ba368d7a8f3410",
+      "bytes": 76084
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_1.jpeg": {
+      "sha256": "b0ce9d8d48870ac535d9830e17c9f4ff920c0bfa970f2443a25ac6dc21dfd8a3",
+      "bytes": 64262
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_10.jpeg": {
+      "sha256": "65092db4439804c8e86133c80496b2fc4ee7121a8fdb4ef6bc814509cb0b2780",
+      "bytes": 38575
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_11.jpeg": {
+      "sha256": "8d2992d5ced1db815088f14f6529f0adce1d483dacd0c82d4cf6d301ab0d05aa",
+      "bytes": 60176
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_12.jpeg": {
+      "sha256": "27dca85fa26632b2b4031ac3d2a61bc8309c8ad32d52b7d734eef5b2726aa27c",
+      "bytes": 44189
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_13.jpeg": {
+      "sha256": "71332a9360c0a2de12927d5eff11d63999c8290533cc928fa1cbd80bb93be2c7",
+      "bytes": 27995
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_2.jpeg": {
+      "sha256": "6c3ae24789f20b3314e2ec1a78b2bc7492798602dbbd48ef0039fb66cefbcf4f",
+      "bytes": 60587
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_3.jpeg": {
+      "sha256": "e7fef15e8ba89e3fa03e8353299165dfc6e129e43a6b38236eae798de110e2cf",
+      "bytes": 55611
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_4.jpeg": {
+      "sha256": "5586704bbcb20aa4d141434d94b1fe13ff3d58af6a175edc8ed82fdfb1a286ee",
+      "bytes": 56780
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_5.jpeg": {
+      "sha256": "0a377ade8c225810d93b5e176d1e21d3699f518045cdd13a761575d2a27942cf",
+      "bytes": 43737
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_6.jpeg": {
+      "sha256": "23e3797714ba4823cc22a9ec24f225885b055e7023d29617f3647ae11093b64b",
+      "bytes": 30612
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_7.jpeg": {
+      "sha256": "37823b99df4e783a032cb34540f7c768d43440347e80694e76fd68392ed44341",
+      "bytes": 31494
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_8.jpeg": {
+      "sha256": "7ff45f38b67f98063e3865cd1cffe1c779f22be73e22e430badead90dd27939f",
+      "bytes": 32184
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/14/9_9.jpeg": {
+      "sha256": "c45138fbd4c00a0f363e5b503e0026429f34cbdc3e575838b5c6f800c966192f",
+      "bytes": 31257
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/2/0_0.jpeg": {
+      "sha256": "fbb4540609dd47afe5dc272d67c768dd74e5ea392251d4c5838ee70171ad6d94",
+      "bytes": 301
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/3/0_0.jpeg": {
+      "sha256": "d06c1d794f8af76ce60f005344303f37694cef449940099bcd0262c85e1c9c57",
+      "bytes": 319
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/4/0_0.jpeg": {
+      "sha256": "7fa86d22dbd551f49ce293ecca282962a2693b088f0b88c2f4870abfe7054cae",
+      "bytes": 387
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/5/0_0.jpeg": {
+      "sha256": "b4ae4e0a00f7f77558d52ea6acbd39baaac0ac2e388ba5a612d41f0c9419830d",
+      "bytes": 573
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/6/0_0.jpeg": {
+      "sha256": "5b96dcef51c39711b36e257453199e4365f0830766e0399a3d06a8f11717df77",
+      "bytes": 1164
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/7/0_0.jpeg": {
+      "sha256": "3864627f2152021634cba0cecac240b2559f2b319153ff166e20578cb431de6b",
+      "bytes": 2818
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/8/0_0.jpeg": {
+      "sha256": "ea6ba47a7ff6a532f1eff9b66aa321685e71778737e8e3f9d327cd86b298a4af",
+      "bytes": 9130
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/9/0_0.jpeg": {
+      "sha256": "884757f514a718e57ab5c9b1ccf671122dfec24c0265425a16ed34f5bdb8bcbd",
+      "bytes": 32860
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206_files/vips-properties.xml": {
+      "sha256": "04646661c43b66ca6272aac55db7e27bdb643e873beb81f20a2c0c69c0ce6b0c",
+      "bytes": 1165
+    },
+    "gallery/explorer/fddca20738857cfdae20982c11e25b0280d8ac841cfd80413326c46364fea1d8/barnards-loop-100-hours-d729af3206.dzi": {
+      "sha256": "352cbeeb4d28714164a8bb0a5867277b669d19364ef80132944b85a1153dd574",
+      "bytes": 206
     }
   }
 }
